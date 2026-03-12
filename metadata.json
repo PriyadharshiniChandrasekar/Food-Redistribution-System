@@ -1,0 +1,5 @@
+{
+  "name": "Food Redistribution System",
+  "description": "A platform connecting food donors with NGOs and volunteers to reduce food waste and feed those in need.",
+  "requestFramePermissions": ["geolocation"]
+}
